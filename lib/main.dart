@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'components.dart';
+import 'students_page.dart';
 
 void main() {
   runApp(const MyApp());
@@ -113,6 +114,17 @@ class _MyHomePageState extends State<MyHomePage> {
                   Navigator.push(
                     context,
                     MaterialPageRoute(builder: (_) => const ComponentsPage()),
+                  );
+                },
+              ),
+              ListTile(
+                leading: const Icon(Icons.person),
+                title: const Text('Alunos'),
+                onTap: () {
+                  Navigator.pop(context);
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (_) => const StudentsPage()),
                   );
                 },
               ),
